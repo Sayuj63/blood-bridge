@@ -50,6 +50,11 @@ export const router = createBrowserRouter([
             handle: handle({ theme: "analytics", actor: "command", title: "Command", layout: "fill" }),
           },
           {
+            path: "business",
+            lazy: page(() => import("./routes/business")),
+            handle: handle({ theme: "clinical", actor: "command", title: "Business model" }),
+          },
+          {
             path: "ledger",
             lazy: page(() => import("./routes/ledger")),
             handle: handle({ theme: "clinical", actor: "command", title: "Audit ledger" }),

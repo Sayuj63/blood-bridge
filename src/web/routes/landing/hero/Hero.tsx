@@ -13,6 +13,7 @@ const NAV = [
   { label: "Home", to: "/", active: true },
   { label: "Info", to: "#info" },
   { label: "Gallery", to: "/stage" },
+  { label: "Business", to: "/business" },
   { label: "Contact", to: "#contact" },
 ] as const;
 

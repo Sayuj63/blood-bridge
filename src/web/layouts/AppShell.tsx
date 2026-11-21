@@ -1,4 +1,4 @@
-import { Droplet, Hospital, Radar, ShieldCheck, Smartphone } from "lucide-react";
+import { BriefcaseBusiness, Droplet, Hospital, Radar, ShieldCheck, Smartphone } from "lucide-react";
 import { useEffect, type ReactNode } from "react";
 import { Link, NavLink, Outlet, useSearchParams } from "react-router";
 import { Logo } from "../brand/Logo";
@@ -17,6 +17,7 @@ const ROLES: { to: string; label: string; icon: ReactNode }[] = [
   { to: "/donor", label: "Donor", icon: <Smartphone className="size-4" aria-hidden /> },
   { to: "/command", label: "Command", icon: <Radar className="size-4" aria-hidden /> },
   { to: "/ledger", label: "Ledger", icon: <ShieldCheck className="size-4" aria-hidden /> },
+  { to: "/business", label: "Business", icon: <BriefcaseBusiness className="size-4" aria-hidden /> },
 ];
 
 /**
