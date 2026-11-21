@@ -85,11 +85,7 @@ export function AppShell() {
                 ))}
               </ul>
             </nav>
-<<<<<<< Updated upstream
-            <div className="flex shrink-0 items-center gap-3">
-=======
             <div className="flex shrink-0 items-center gap-2.5 sm:gap-3">
->>>>>>> Stashed changes
               <span className="hidden md:inline-flex">
                 <LiveDot status={status} />
               </span>
